@@ -18,5 +18,5 @@ Independent developer building small, local-first browser utilities and native i
 - **YouTube Walkthroughs**: [youtube.com/@jieying-tools](https://www.youtube.com/@jieying-tools)
 - **Technical Write-ups**: [DEV.to (@jieying_dev)](https://dev.to/jieying_dev) · [Medium (@yingjieapple2026)](https://medium.com/@yingjieapple2026)
 - **Downloadable Sample Packs**: [itch.io](https://yingjieapple2026-tech.itch.io/)
-- **X / Updates**: [@Yingjiereac](https://x.com/Yingjiereac)
+- **X / Updates**: [@heyjieying](https://x.com/heyjieying)
 - **Contact**: `support@linesheetcraft.com`
